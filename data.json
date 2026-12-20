@@ -16,17 +16,16 @@
     "location": "184 Baburam Acharya Sadak, Sinamangal",
     "fee": null,
     "hours": "24-hour emergency services",
-    "services": "Emergency, OPD, laboratory and imaging"
-  },
+"services": "Emergency, pathology, X-ray, CT scan and ICU"  },
   {
     "id": 3,
     "name": "Saffal Medical Centre",
-    "category": "Clinic",
-    "location": "Sinamangal-09, Kathmandu",
-    "fee": null,
-    "hours": "8:00 AM - 5:30 PM",
-    "services": "Medical checkups and health examinations"
-  },
+        "category": "Clinic",
+        "location": "Sinamangal-09, Kathmandu",
+        "fee": null,
+        "hours": "8:00 AM - 5:30 PM",
+        "services": "Medical checkups and health examinations"
+    },
   {
     "id": 4,
     "name": "Aalimah Diagnostic Center",
@@ -40,8 +39,7 @@
     "id": 5,
     "name": "AlKhaleej Medical Center",
     "category": "Clinic",
-    "location": "Sinamangal Chowk, Ward 9",
-    "fee": null,
+"location": "3, L.M.S Complex, Sinamangal Chowk, Ward No. 9, Kathmandu",    "fee": null,
     "hours": "Not publicly confirmed",
     "services": "Medical centre services"
   },
@@ -60,8 +58,7 @@
     "category": "Clinic",
     "location": "Sinamangal-09, Kathmandu",
     "fee": null,
-    "hours": "7:00 AM - 9:00 PM (directory listing)",
-    "services": "Health checkups and laboratory testing"
+"hours": "Not publicly confirmed",    "services": "Health checkups and laboratory testing"
   },
   {
     "id": 8,
@@ -69,8 +66,7 @@
     "category": "Clinic",
     "location": "Tarahall Chowk, opposite Citizen Bank",
     "fee": null,
-    "hours": "9:00 AM - 12:00 AM (directory listing)",
-    "services": "Medical and diagnostic services"
+"hours": "Not publicly confirmed",    "services": "Medical and diagnostic services"
   },
   {
     "id": 9,
