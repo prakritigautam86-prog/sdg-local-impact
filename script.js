@@ -68,28 +68,35 @@ function displayFacilities() {
         return;
     }
 
-    filteredFacilities.forEach(facility => {
-        const card = document.createElement("article");
+    
+const cards = filteredFacilities.map(({
+    id, name, category, location, fee, hours, services
+}) => {
+    const card = document.createElement("article");
 
-        card.className = "facility-card";
-        card.dataset.id = facility.id;
+    card.className = "facility-card";
+    card.dataset.id = id;
 
-        card.innerHTML = `
-            <span class="category-tag">${facility.category}</span>
-            <h3>${facility.name}</h3>
-            <p><strong>Location:</strong> ${facility.location}</p>
-<p><strong>Consultation fee:</strong> ${
-    facility.fee === null ? "Not confirmed" : "NPR " + facility.fee
-}</p>            <p><strong>Opening hours:</strong> ${facility.hours}</p>
-            <p><strong>Services:</strong> ${facility.services}</p>
-            <button class="favourite-btn" data-action="favourite"
-                data-id="${facility.id}">
-                ${favourites.includes(facility.id) ? "★ Saved" : "☆ Save"}
-            </button>
-        `;
+    card.innerHTML = `
+        <span class="category-tag">${category}</span>
+        <h3>${name}</h3>
+        <p><strong>Location:</strong> ${location}</p>
+        <p><strong>Consultation fee:</strong> ${
+            fee === null ? "Not confirmed" : "NPR " + fee
+        }</p>
+        <p><strong>Opening hours:</strong> ${hours}</p>
+        <p><strong>Services:</strong> ${services}</p>
+        <button class="favourite-btn" data-action="favourite"
+            data-id="${id}">
+            ${favourites.includes(id) ? "★ Saved" : "☆ Save"}
+        </button>
+    `;
 
-        facilityList.appendChild(card);
-    });
+    return card;
+});
+
+cards.forEach(card => facilityList.appendChild(card));
+
 }
 
 function updateSummary(items) {
