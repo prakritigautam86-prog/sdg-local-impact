@@ -1,0 +1,277 @@
+
+:root {
+    --primary: #176b55;
+    --primary-dark: #104b3d;
+    --accent: #dff3e9;
+    --background: #f6faf7;
+    --white: #ffffff;
+    --text: #24352e;
+    --muted: #65766d;
+    --border: #dce8e0;
+    --shadow: 0 5px 20px rgba(20, 70, 50, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background: var(--white);
+    box-shadow: var(--shadow);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.hero {
+    padding: 85px 7%;
+    text-align: center;
+    background: linear-gradient(135deg, #dff3e9, #eef8f2);
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    color: var(--primary-dark);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.hero-button,
+button {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--white);
+    padding: 12px 23px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero-button:hover,
+button:hover {
+    background: var(--primary-dark);
+}
+
+.section {
+    padding: 55px 7%;
+}
+
+.section h2 {
+    font-size: 28px;
+    color: var(--primary-dark);
+    margin-bottom: 12px;
+}
+
+.section > p {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+.about {
+    background: var(--white);
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: var(--white);
+    color: var(--text);
+    font: inherit;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid var(--primary);
+}
+
+.controls label,
+form label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.summary {
+    padding: 16px;
+    background: var(--accent);
+    color: var(--primary-dark);
+    border-radius: 8px;
+    margin-bottom: 22px;
+    font-weight: bold;
+}
+
+.facility-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.facility-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s;
+}
+
+.facility-card:hover {
+    transform: translateY(-4px);
+}
+
+.facility-card h3 {
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+}
+
+.facility-card p {
+    margin: 7px 0;
+    color: var(--muted);
+}
+
+.category-tag {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--primary-dark);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.favourite-btn {
+    margin-top: 15px;
+}
+
+.report {
+    background: var(--white);
+}
+
+#report-form {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.error {
+    color: #b42318;
+    font-size: 13px;
+}
+
+#form-message {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    background: var(--primary-dark);
+    color: var(--white);
+    padding: 25px;
+}
+
+@media (min-width: 600px) {
+    .controls {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .facility-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1000px) {
+    .facility-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .section {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+}
+
+@media (max-width: 400px) {
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 55px 5%;
+    }
+
+    .section {
+        padding: 40px 5%;
+    }
+}

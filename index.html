@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find healthcare facilities and pharmacies in Sinamangal, Kathmandu.">
+    <title>HealthNear | Sinamangal Healthcare Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">HealthNear</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#facilities">Facilities</a>
+                <a href="#report">Report an Update</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">YOUR LOCAL HEALTHCARE GUIDE</p>
+            <h1>Healthcare Near You</h1>
+            <p>Explore pharmacies and healthcare facilities around Sinamangal, Kathmandu.</p>
+            <a href="#facilities" class="hero-button">Explore Facilities</a>
+        </section>
+
+        <section id="about" class="about section">
+            <h2>About This Project</h2>
+            <p>
+                HealthNear is a local information project connected to
+                Sustainable Development Goal 3: Good Health and Well-being.
+                It aims to make healthcare information easier to find for
+                people living around Sinamangal.
+            </p>
+        </section>
+
+        <section id="facilities" class="facilities section">
+            <h2>Find Healthcare Facilities</h2>
+            <p>Search and explore available local healthcare information.</p>
+
+            <div class="controls">
+                <label for="search">Search facilities</label>
+                <input type="search" id="search"
+                    placeholder="Search by name or location">
+
+                <label for="category">Filter by category</label>
+                <select id="category">
+                    <option value="all">All categories</option>
+                    <option value="Pharmacy">Pharmacy</option>
+                    <option value="Hospital">Hospital</option>
+                    <option value="Clinic">Clinic</option>
+                </select>
+
+                <label for="sort">Sort by</label>
+                <select id="sort">
+                   <option value="name">Name (A–Z)</option>
+<option value="id-asc">Record ID (Low to High)</option>
+<option value="id-desc">Record ID (High to Low)</option>
+                </select>
+            </div>
+
+            <div id="summary" class="summary" aria-live="polite">
+                Loading healthcare information...
+            </div>
+
+            <div id="facility-list" class="facility-grid">
+                <p>Loading facilities...</p>
+            </div>
+        </section>
+
+        <section id="report" class="report section">
+            <h2>Report a New Place or Update</h2>
+            <p>Share information about a healthcare facility.</p>
+
+            <form id="report-form" novalidate>
+                <label for="place-name">Facility name</label>
+                <input type="text" id="place-name" required>
+                <small id="name-error" class="error"></small>
+
+                <label for="place-category">Category</label>
+                <select id="place-category" required>
+                    <option value="">Choose category</option>
+                    <option value="Pharmacy">Pharmacy</option>
+                    <option value="Hospital">Hospital</option>
+                    <option value="Clinic">Clinic</option>
+                </select>
+                <small id="category-error" class="error"></small>
+
+                <label for="place-location">Location</label>
+                <input type="text" id="place-location" required>
+                <small id="location-error" class="error"></small>
+
+                <label for="place-fee">Consultation fee (NPR)</label>
+                <input type="number" id="place-fee" min="0" required>
+                <small id="fee-error" class="error"></small>
+
+                <label for="place-hours">Opening hours</label>
+                <input type="text" id="place-hours" required>
+                <small id="hours-error" class="error"></small>
+
+                <button type="submit">Submit Information</button>
+                <p id="form-message" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>HealthNear | SDG 3 – Good Health and Well-being</p>
+        <p>Sinamangal, Kathmandu, Nepal</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,138 @@
+
+[
+  {
+    "id": 1,
+    "name": "Hope Hospital",
+    "category": "Hospital",
+    "location": "Sinamangal, Kathmandu",
+    "fee": null,
+    "hours": "24/7 emergency service",
+    "services": "Emergency, OPD, ICU and diagnostics"
+  },
+  {
+    "id": 2,
+    "name": "Kathmandu Medical College Teaching Hospital",
+    "category": "Hospital",
+    "location": "184 Baburam Acharya Sadak, Sinamangal",
+    "fee": null,
+    "hours": "24-hour emergency services",
+    "services": "Emergency, OPD, laboratory and imaging"
+  },
+  {
+    "id": 3,
+    "name": "Saffal Medical Centre",
+    "category": "Clinic",
+    "location": "Sinamangal-09, Kathmandu",
+    "fee": null,
+    "hours": "8:00 AM - 5:30 PM",
+    "services": "Medical checkups and health examinations"
+  },
+  {
+    "id": 4,
+    "name": "Aalimah Diagnostic Center",
+    "category": "Clinic",
+    "location": "Sinamangal-09, near Sinamangal Bridge",
+    "fee": null,
+    "hours": "Not publicly confirmed",
+    "services": "Diagnostic services"
+  },
+  {
+    "id": 5,
+    "name": "AlKhaleej Medical Center",
+    "category": "Clinic",
+    "location": "Sinamangal Chowk, Ward 9",
+    "fee": null,
+    "hours": "Not publicly confirmed",
+    "services": "Medical centre services"
+  },
+  {
+    "id": 6,
+    "name": "Al-Mashoor Diagnostic Center",
+    "category": "Clinic",
+    "location": "Sinamangal Chowk, Airport Road",
+    "fee": null,
+    "hours": "Not publicly confirmed",
+    "services": "Diagnostic services"
+  },
+  {
+    "id": 7,
+    "name": "Sinamangal Health Care and Diagnosis Center",
+    "category": "Clinic",
+    "location": "Sinamangal-09, Kathmandu",
+    "fee": null,
+    "hours": "7:00 AM - 9:00 PM (directory listing)",
+    "services": "Health checkups and laboratory testing"
+  },
+  {
+    "id": 8,
+    "name": "Riza Medical and Diagnostic Center",
+    "category": "Clinic",
+    "location": "Tarahall Chowk, opposite Citizen Bank",
+    "fee": null,
+    "hours": "9:00 AM - 12:00 AM (directory listing)",
+    "services": "Medical and diagnostic services"
+  },
+  {
+    "id": 9,
+    "name": "Sudha Medical and Diagnostic Center",
+    "category": "Clinic",
+    "location": "Sinamangal Road, Kathmandu",
+    "fee": null,
+    "hours": "9:00 AM - 5:00 PM (directory listing)",
+    "services": "Medical checkups and diagnostics"
+  },
+  {
+    "id": 10,
+    "name": "Jwalanta Pharma",
+    "category": "Pharmacy",
+    "location": "Sinamangal Road, opposite KMC",
+    "fee": null,
+    "hours": "6:00 AM - 11:00 PM (directory listing)",
+    "services": "Pharmacy and medicines"
+  },
+  {
+    "id": 11,
+    "name": "Silesh Pharma",
+    "category": "Pharmacy",
+    "location": "Bagmati Sinamangal Bridge",
+    "fee": null,
+    "hours": "7:00 AM - 9:00 PM (directory listing)",
+    "services": "Pharmacy and medicines"
+  },
+  {
+    "id": 12,
+    "name": "Kushal Drug D",
+    "category": "Pharmacy",
+    "location": "Sinamangal Road, Kathmandu",
+    "fee": null,
+    "hours": "6:30 AM - 9:30 PM (directory listing)",
+    "services": "Pharmacy and medicines"
+  },
+  {
+    "id": 13,
+    "name": "Nabil Pharma",
+    "category": "Pharmacy",
+    "location": "9 Sinamangal Road, Kathmandu",
+    "fee": null,
+    "hours": "6:00 AM - 10:00 PM (directory listing)",
+    "services": "Pharmacy and medicines"
+  },
+  {
+    "id": 14,
+    "name": "Diya Pharma",
+    "category": "Pharmacy",
+    "location": "Sinamangal Road, Kathmandu",
+    "fee": null,
+    "hours": "8:00 AM - 8:00 PM (directory listing)",
+    "services": "Pharmacy and medicines"
+  },
+  {
+    "id": 15,
+    "name": "Tapasya Pharmacy",
+    "category": "Pharmacy",
+    "location": "Sinamangal Marg, Kathmandu",
+    "fee": null,
+    "hours": "7:00 AM - 9:00 PM (directory listing)",
+    "services": "Pharmacy and medicines"
+  }
+]
